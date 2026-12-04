@@ -1,0 +1,458 @@
+{
+  "verified_at": "2026-12-04T16:32:45.831139+00:00",
+  "visual_confirmation": "pending parent Chrome sign-in",
+  "version": {
+    "data": {
+      "type": "appStoreVersions",
+      "id": "ab33fbad-7278-4b7d-bd50-5ff97144365e",
+      "attributes": {
+        "platform": "IOS",
+        "versionString": "1.4.2",
+        "appStoreState": "WAITING_FOR_REVIEW",
+        "appVersionState": "WAITING_FOR_REVIEW",
+        "copyright": "2025 entaku",
+        "reviewType": "APP_STORE",
+        "releaseType": "MANUAL",
+        "earliestReleaseDate": null,
+        "usesIdfa": null,
+        "downloadable": true,
+        "createdDate": "2026-12-04T08:22:26-08:00"
+      },
+      "relationships": {
+        "appStoreVersionLocalizations": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/relationships/appStoreVersionLocalizations",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/appStoreVersionLocalizations"
+          }
+        },
+        "build": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/relationships/build",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/build"
+          }
+        },
+        "appStoreVersionPhasedRelease": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/relationships/appStoreVersionPhasedRelease",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/appStoreVersionPhasedRelease"
+          }
+        },
+        "gameCenterAppVersion": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/relationships/gameCenterAppVersion",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/gameCenterAppVersion"
+          }
+        },
+        "routingAppCoverage": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/relationships/routingAppCoverage",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/routingAppCoverage"
+          }
+        },
+        "appStoreReviewDetail": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/relationships/appStoreReviewDetail",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/appStoreReviewDetail"
+          }
+        },
+        "appStoreVersionSubmission": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/relationships/appStoreVersionSubmission",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/appStoreVersionSubmission"
+          }
+        },
+        "appClipDefaultExperience": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/relationships/appClipDefaultExperience",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/appClipDefaultExperience"
+          }
+        },
+        "appStoreVersionExperiments": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/relationships/appStoreVersionExperiments",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/appStoreVersionExperiments"
+          }
+        },
+        "appStoreVersionExperimentsV2": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/relationships/appStoreVersionExperimentsV2",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/appStoreVersionExperimentsV2"
+          }
+        },
+        "customerReviews": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/relationships/customerReviews",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/customerReviews"
+          }
+        },
+        "alternativeDistributionPackage": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/relationships/alternativeDistributionPackage",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/alternativeDistributionPackage"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e"
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e"
+    }
+  },
+  "build": {
+    "data": {
+      "type": "builds",
+      "id": "110b32a6-c101-49b5-a692-aa78963ce41c",
+      "attributes": {
+        "version": "19",
+        "uploadedDate": "2026-12-04T08:28:47-08:00",
+        "expirationDate": "2027-03-04T08:28:47-08:00",
+        "expired": false,
+        "minOsVersion": "26.1",
+        "lsMinimumSystemVersion": null,
+        "computedMinMacOsVersion": "26.1",
+        "computedMinVisionOsVersion": "26.1",
+        "iconAssetToken": {
+          "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/31/1c/b1311c51-ea84-7e36-a3e8-27a4378eb16d/AppIcon76x76@2x_U007eipad.png/{w}x{h}bb.{f}",
+          "width": 152,
+          "height": 152
+        },
+        "processingState": "VALID",
+        "buildAudienceType": "APP_STORE_ELIGIBLE",
+        "usesNonExemptEncryption": false
+      },
+      "relationships": {
+        "preReleaseVersion": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c/relationships/preReleaseVersion",
+            "related": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c/preReleaseVersion"
+          }
+        },
+        "individualTesters": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c/relationships/individualTesters",
+            "related": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c/individualTesters"
+          }
+        },
+        "betaGroups": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c/relationships/betaGroups"
+          }
+        },
+        "betaBuildLocalizations": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c/relationships/betaBuildLocalizations",
+            "related": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c/betaBuildLocalizations"
+          }
+        },
+        "appEncryptionDeclaration": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c/relationships/appEncryptionDeclaration",
+            "related": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c/appEncryptionDeclaration"
+          }
+        },
+        "betaAppReviewSubmission": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c/relationships/betaAppReviewSubmission",
+            "related": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c/betaAppReviewSubmission"
+          }
+        },
+        "app": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c/relationships/app",
+            "related": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c/app"
+          }
+        },
+        "buildBetaDetail": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c/relationships/buildBetaDetail",
+            "related": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c/buildBetaDetail"
+          }
+        },
+        "appStoreVersion": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c/relationships/appStoreVersion",
+            "related": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c/appStoreVersion"
+          }
+        },
+        "icons": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c/relationships/icons",
+            "related": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c/icons"
+          }
+        },
+        "perfPowerMetrics": {
+          "links": {
+            "related": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c/perfPowerMetrics"
+          }
+        },
+        "diagnosticSignatures": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c/relationships/diagnosticSignatures",
+            "related": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c/diagnosticSignatures"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/builds/110b32a6-c101-49b5-a692-aa78963ce41c"
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/build"
+    }
+  },
+  "localizations": {
+    "data": [
+      {
+        "type": "appStoreVersionLocalizations",
+        "id": "3d905069-184e-46ef-879b-715c719bce72",
+        "attributes": {
+          "description": "Track your speed in real-time — for driving, cycling, or running.\nLarge digital display you can read at a glance. Automatically records max speed, average speed, and total distance.\nExport your trip history as CSV and take full ownership of your data.\n\n◆ New in v1.2.0\n- mph / km/h toggle (great for import cars and international travel)\n- Speed statistics (max speed, average speed, and total distance — auto-calculated)\n- Data export (export your ride history as CSV)\n- 7-day free trial (try all premium features for free)\n\n◆ All Features\n- Real-time speed display (mph / km/h switchable)\n- Large, easy-to-read digital display\n- 3 font styles (System, Digital Modern, Digital Classic)\n- Location history recording with map view\n- Speed statistics (max, average, distance)\n- Data export (CSV format)\n- Color-coded pins based on speed (green: slow, yellow: medium, orange: fast, red: very fast)\n- Background recording support\n\n◆ Highlights\n- Simple and intuitive interface\n- Dark mode optimized black background design\n- Stores up to 1000 location records\n- View your route on Apple Maps\n\n◆ Premium Plan — 7-Day Free Trial\n- Speed statistics reports (max speed, average speed & distance)\n- CSV data export\n- Ad-free experience\nCancel anytime. Try everything free for 7 days — no commitment required.\n\nWhether you're driving, cycling, or running, this speedometer app is your perfect companion for tracking your speed on the go.\n\nTerms of Use: https://speedmeter-f9de0.web.app/terms.html",
+          "locale": "en-US",
+          "keywords": "speedometer,GPS,mph,HUD,car,bike,cycling,drive,workout,velocity,odometer,running,tracker,kmh,speed",
+          "marketingUrl": "https://speedmeter-f9de0.web.app",
+          "promotionalText": null,
+          "supportUrl": "https://speedmeter-f9de0.web.app/support.html",
+          "whatsNew": "Updated App Store listing information."
+        },
+        "relationships": {
+          "appScreenshotSets": {
+            "links": {
+              "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3d905069-184e-46ef-879b-715c719bce72/relationships/appScreenshotSets",
+              "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3d905069-184e-46ef-879b-715c719bce72/appScreenshotSets"
+            }
+          },
+          "appPreviewSets": {
+            "links": {
+              "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3d905069-184e-46ef-879b-715c719bce72/relationships/appPreviewSets",
+              "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3d905069-184e-46ef-879b-715c719bce72/appPreviewSets"
+            }
+          },
+          "searchKeywords": {
+            "links": {
+              "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3d905069-184e-46ef-879b-715c719bce72/relationships/searchKeywords",
+              "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3d905069-184e-46ef-879b-715c719bce72/searchKeywords"
+            }
+          },
+          "placements": {
+            "links": {
+              "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3d905069-184e-46ef-879b-715c719bce72/relationships/placements",
+              "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3d905069-184e-46ef-879b-715c719bce72/placements"
+            }
+          }
+        },
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3d905069-184e-46ef-879b-715c719bce72"
+        }
+      },
+      {
+        "type": "appStoreVersionLocalizations",
+        "id": "8e2104e4-d81a-47fc-848a-cd76f251f631",
+        "attributes": {
+          "description": "自転車・車・ランニングの速度をリアルタイム計測。\n大きなデジタル表示で走行中も一目でわかる、シンプルなGPSスピードメーターアプリです。\n最高速度・平均速度・走行距離を自動集計し、走行データをCSVでエクスポートできます。\n\n◆ v1.2.0 新機能\n- mph / km/h 切り替え対応（海外ドライブ・輸入車にも最適）\n- 速度統計（最高速度・平均速度・走行距離を自動集計）\n- データエクスポート（走行記録をCSVで書き出し・共有）\n- 7日間無料トライアル（プレミアム機能を無料でお試し）\n\n◆ 全機能\n- リアルタイム速度表示（km/h・mph 切り替え可能）\n- 大きくて見やすいデジタル表示\n- 3種類のフォントスタイル（システム、デジタルモダン、デジタルクラシック）\n- 走行履歴の記録と地図表示\n- 速度統計（最高速度・平均速度・走行距離）\n- データエクスポート（CSV形式）\n- 速度に応じた色分けピン表示（緑：低速、黄：中速、橙：やや高速、赤：高速）\n- バックグラウンドでの記録に対応\n\n◆ 特徴\n- シンプルで直感的なインターフェース\n- ダークモードに最適化された黒背景デザイン\n- 最大1000件の走行履歴を保存\n- Apple純正マップで走行ルートを確認\n\n◆ プレミアムプラン（7日間無料トライアル実施中）\n- 速度統計レポート（最高速度・平均速度・走行距離）\n- 走行データのCSVエクスポート\n- 広告非表示\n解約はいつでも可能。まず7日間、完全無料でお試しください。\n\nドライブのお供に、サイクリングの記録に、ランニングのペース確認に。あらゆる移動シーンで活躍するスピードメーターアプリをぜひお試しください。\n\n利用規約: https://speedmeter-f9de0.web.app/terms.html",
+          "locale": "ja",
+          "keywords": "スピードメーター,速度計,GPS,mph,km/h,ドライブ,サイクリング,走行記録,バイク,自転車,トレーニング,ジョギング,計測,ツーリング,車,速度,ロードバイク,マラソン,ウォーキング,現在地",
+          "marketingUrl": null,
+          "promotionalText": null,
+          "supportUrl": "https://speedmeter-f9de0.web.app/support.html",
+          "whatsNew": "App Storeの掲載情報を更新しました。"
+        },
+        "relationships": {
+          "appScreenshotSets": {
+            "links": {
+              "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8e2104e4-d81a-47fc-848a-cd76f251f631/relationships/appScreenshotSets",
+              "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8e2104e4-d81a-47fc-848a-cd76f251f631/appScreenshotSets"
+            }
+          },
+          "appPreviewSets": {
+            "links": {
+              "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8e2104e4-d81a-47fc-848a-cd76f251f631/relationships/appPreviewSets",
+              "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8e2104e4-d81a-47fc-848a-cd76f251f631/appPreviewSets"
+            }
+          },
+          "searchKeywords": {
+            "links": {
+              "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8e2104e4-d81a-47fc-848a-cd76f251f631/relationships/searchKeywords",
+              "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8e2104e4-d81a-47fc-848a-cd76f251f631/searchKeywords"
+            }
+          },
+          "placements": {
+            "links": {
+              "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8e2104e4-d81a-47fc-848a-cd76f251f631/relationships/placements",
+              "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8e2104e4-d81a-47fc-848a-cd76f251f631/placements"
+            }
+          }
+        },
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8e2104e4-d81a-47fc-848a-cd76f251f631"
+        }
+      }
+    ],
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/ab33fbad-7278-4b7d-bd50-5ff97144365e/appStoreVersionLocalizations"
+    },
+    "meta": {
+      "paging": {
+        "total": 2,
+        "limit": 50
+      }
+    }
+  },
+  "app_info_localizations": {
+    "data": [
+      {
+        "type": "appInfoLocalizations",
+        "id": "f77b987a-04ba-4dd0-a596-479e631b7e83",
+        "attributes": {
+          "locale": "en-US",
+          "name": "Speedmeter - GPS Speedometer",
+          "subtitle": "Real-Time Speed & Trip Tracker",
+          "privacyPolicyUrl": "https://speedmeter-f9de0.web.app/privacy.html",
+          "privacyChoicesUrl": null,
+          "privacyPolicyText": null
+        },
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appInfoLocalizations/f77b987a-04ba-4dd0-a596-479e631b7e83"
+        }
+      },
+      {
+        "type": "appInfoLocalizations",
+        "id": "85fbbad7-7fa1-407c-916d-e0212c5695ad",
+        "attributes": {
+          "locale": "ja",
+          "name": "Speedmeter - GPS速度計・スピードメーター",
+          "subtitle": "自転車・車の速度計測と走行記録",
+          "privacyPolicyUrl": "https://speedmeter-f9de0.web.app/privacy.html",
+          "privacyChoicesUrl": null,
+          "privacyPolicyText": null
+        },
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appInfoLocalizations/85fbbad7-7fa1-407c-916d-e0212c5695ad"
+        }
+      }
+    ],
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appInfos/935f70ce-23a7-4526-8cac-24f2f03034ae/appInfoLocalizations"
+    },
+    "meta": {
+      "paging": {
+        "total": 2,
+        "limit": 50
+      }
+    }
+  },
+  "reviews": {
+    "data": [
+      {
+        "type": "reviewSubmissions",
+        "id": "5fcf513c-d251-498d-a88a-dbbf14148429",
+        "attributes": {
+          "platform": "IOS",
+          "submittedDate": "2026-12-04T16:32:24.482Z",
+          "state": "WAITING_FOR_REVIEW"
+        },
+        "relationships": {
+          "items": {
+            "links": {
+              "self": "https://api.appstoreconnect.apple.com/v1/reviewSubmissions/5fcf513c-d251-498d-a88a-dbbf14148429/relationships/items",
+              "related": "https://api.appstoreconnect.apple.com/v1/reviewSubmissions/5fcf513c-d251-498d-a88a-dbbf14148429/items"
+            }
+          }
+        },
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/reviewSubmissions/5fcf513c-d251-498d-a88a-dbbf14148429"
+        }
+      },
+      {
+        "type": "reviewSubmissions",
+        "id": "6421be78-4c61-46c8-a9f4-2c5321ce33df",
+        "attributes": {
+          "platform": "IOS",
+          "submittedDate": "2026-10-23T23:44:45.96Z",
+          "state": "COMPLETE"
+        },
+        "relationships": {
+          "items": {
+            "links": {
+              "self": "https://api.appstoreconnect.apple.com/v1/reviewSubmissions/6421be78-4c61-46c8-a9f4-2c5321ce33df/relationships/items",
+              "related": "https://api.appstoreconnect.apple.com/v1/reviewSubmissions/6421be78-4c61-46c8-a9f4-2c5321ce33df/items"
+            }
+          }
+        },
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/reviewSubmissions/6421be78-4c61-46c8-a9f4-2c5321ce33df"
+        }
+      },
+      {
+        "type": "reviewSubmissions",
+        "id": "f2391460-d4cf-4318-88cd-3879c9d6aeb8",
+        "attributes": {
+          "platform": "IOS",
+          "submittedDate": "2026-09-15T11:49:22.246Z",
+          "state": "COMPLETE"
+        },
+        "relationships": {
+          "items": {
+            "links": {
+              "self": "https://api.appstoreconnect.apple.com/v1/reviewSubmissions/f2391460-d4cf-4318-88cd-3879c9d6aeb8/relationships/items",
+              "related": "https://api.appstoreconnect.apple.com/v1/reviewSubmissions/f2391460-d4cf-4318-88cd-3879c9d6aeb8/items"
+            }
+          }
+        },
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/reviewSubmissions/f2391460-d4cf-4318-88cd-3879c9d6aeb8"
+        }
+      },
+      {
+        "type": "reviewSubmissions",
+        "id": "29432053-9b84-4a0d-aba2-6297ab4656b3",
+        "attributes": {
+          "platform": "IOS",
+          "submittedDate": "2026-08-01T09:45:31.015Z",
+          "state": "COMPLETE"
+        },
+        "relationships": {
+          "items": {
+            "links": {
+              "self": "https://api.appstoreconnect.apple.com/v1/reviewSubmissions/29432053-9b84-4a0d-aba2-6297ab4656b3/relationships/items",
+              "related": "https://api.appstoreconnect.apple.com/v1/reviewSubmissions/29432053-9b84-4a0d-aba2-6297ab4656b3/items"
+            }
+          }
+        },
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/reviewSubmissions/29432053-9b84-4a0d-aba2-6297ab4656b3"
+        }
+      },
+      {
+        "type": "reviewSubmissions",
+        "id": "919d7d65-91ca-4483-9c2f-e41fce6bcd18",
+        "attributes": {
+          "platform": "IOS",
+          "submittedDate": "2026-07-29T23:47:56.914Z",
+          "state": "COMPLETE"
+        },
+        "relationships": {
+          "items": {
+            "links": {
+              "self": "https://api.appstoreconnect.apple.com/v1/reviewSubmissions/919d7d65-91ca-4483-9c2f-e41fce6bcd18/relationships/items",
+              "related": "https://api.appstoreconnect.apple.com/v1/reviewSubmissions/919d7d65-91ca-4483-9c2f-e41fce6bcd18/items"
+            }
+          }
+        },
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/reviewSubmissions/919d7d65-91ca-4483-9c2f-e41fce6bcd18"
+        }
+      }
+    ],
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/apps/6756532069/reviewSubmissions?filter%5Bplatform%5D=IOS&limit=10"
+    },
+    "meta": {
+      "paging": {
+        "total": 5,
+        "limit": 10
+      }
+    }
+  }
+}

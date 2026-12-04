@@ -1,0 +1,83 @@
+[01:32:10]: Seems like launching fastlane takes a while - please run
+[01:32:10]: 
+[01:32:10]: $ [sudo] gem cleanup
+[01:32:10]: 
+[01:32:10]: to uninstall outdated gems and make fastlane launch faster
+[01:32:10]: Alternatively it's recommended to start using a Gemfile to lock your dependencies
+[01:32:10]: To get started with a Gemfile, run
+[01:32:10]: 
+[01:32:10]: $ bundle init
+[01:32:10]: $ echo 'gem "fastlane"' >> Gemfile
+[01:32:10]: $ bundle install
+[01:32:10]: 
+[01:32:10]: After creating the Gemfile and Gemfile.lock, commit those files into version control
+[01:32:10]: Get started using a Gemfile for fastlane https://docs.fastlane.tools/getting-started/ios/setup/#use-a-gemfile
+[01:32:10]: WARNING: Support for your Ruby version (3.2.2) is going away. fastlane will soon require Ruby 3.3.0 or newer.
+[01:32:11]: ------------------------------
+[01:32:11]: --- Step: default_platform ---
+[01:32:11]: ------------------------------
+[01:32:11]: Driving the lane 'ios submit' 🚀
+[01:32:11]: ---------------------------------------
+[01:32:11]: --- Step: app_store_connect_api_key ---
+[01:32:11]: ---------------------------------------
+[01:32:11]: ---------------------
+[01:32:11]: --- Step: deliver ---
+[01:32:11]: ---------------------
+[01:32:11]: Creating authorization token for App Store Connect API
+
++---------------------------------------------------------------+
+|                    deliver 2.236.1 Summary                    |
++--------------------------------------+------------------------+
+| api_key                              | ********               |
+| app_identifier                       | com.entaku.speedmeter  |
+| app_version                          | 1.4.2                  |
+| build_number                         | 19                     |
+| skip_binary_upload                   | true                   |
+| skip_app_version_update              | true                   |
+| skip_metadata                        | true                   |
+| skip_screenshots                     | true                   |
+| force                                | true                   |
+| submit_for_review                    | true                   |
+| automatic_release                    | false                  |
+| run_precheck_before_submit           | false                  |
+| precheck_include_in_app_purchases    | false                  |
+| submission_information.export_compl  | false                  |
+| iance_uses_encryption                |                        |
+| screenshots_path                     | ./fastlane/screenshots |
+| metadata_path                        | ./fastlane/metadata    |
+| platform                             | ios                    |
+| edit_live                            | false                  |
+| use_live_version                     | false                  |
+| preview_frame_time_code              | 00:00:05:00            |
+| overwrite_preview_videos             | false                  |
+| overwrite_screenshots                | false                  |
+| screenshot_processing_timeout        | 3600                   |
+| sync_screenshots                     | false                  |
+| verify_only                          | false                  |
+| reject_if_possible                   | false                  |
+| version_check_wait_retry_limit       | 7                      |
+| phased_release                       | false                  |
+| reset_ratings                        | false                  |
+| precheck_default_rule_level          | warn                   |
+| ignore_language_directory_validatio  | false                  |
+| n                                    |                        |
++--------------------------------------+------------------------+
+
+[01:32:12]: Selecting existing build-number: 19
+[01:32:13]: Selecting build 1.4.2 (19)...
+[01:32:16]: Successfully selected build
+[01:32:25]: Successfully submitted the app for review!
+
++---------------------------------------------+
+|              fastlane summary               |
++------+------------------------+-------------+
+| Step | Action                 | Time (in s) |
++------+------------------------+-------------+
+| 1    | default_platform       | 0           |
+| 2    | app_store_connect_api  | 0           |
+|      | _key                   |             |
+| 3    | deliver                | 14          |
++------+------------------------+-------------+
+
+[01:32:25]: fastlane.tools finished successfully 🎉
+[01:32:25]: WARNING: Support for your Ruby version (3.2.2) is going away. fastlane will soon require Ruby 3.3.0 or newer.

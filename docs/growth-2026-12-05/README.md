@@ -26,7 +26,13 @@ Started on clean main at `79b4f6c`, fetched origin and confirmed up to date. Loc
 
 ## Submission
 
-Upload / submission state will be recorded after ASC processing. Browser visual confirmation is performed by the parent analytics lead; API success alone is not visual confirmation. Approval does not publish this manual-release version.
+Uploaded successfully (Delivery UUID `110b32a6-c101-49b5-a692-aa78963ce41c`), then ASC processing reached VALID. fastlane submitted 1.4.2 (19) at 2026-12-05 01:32:24 JST. API readback confirms `WAITING_FOR_REVIEW`, review submission ID `5fcf513c-d251-498d-a88a-dbbf14148429`, `releaseType=MANUAL`, build 19, and the exact new Japanese subtitle. `submitted.json` and `fastlane-submit.log` preserve the result.
+
+Initial submission encountered a newly required `socialMedia` age-rating answer. The app has no social media feature; `socialMedia=false` was saved and read back. Existing advertising=true and all other answers were retained. See `age-rating-social-media.json` and [Apple’s announcement](https://developer.apple.com/news/?id=tlur8uvi).
+
+Browser visual confirmation is pending parent analytics lead Chrome sign-in; API success alone is not visual confirmation. Approval does not publish this manual-release version.
+
+ASC: https://appstoreconnect.apple.com/apps/6756532069/distribution/ios/version/ab33fbad-7278-4b7d-bd50-5ff97144365e
 
 ## Measurement
 
