@@ -1,0 +1,86 @@
+[
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "3d905069-184e-46ef-879b-715c719bce72",
+    "attributes": {
+      "description": "Track your speed in real-time — for driving, cycling, or running.\nLarge digital display you can read at a glance. Automatically records max speed, average speed, and total distance.\nExport your trip history as CSV and take full ownership of your data.\n\n◆ New in v1.2.0\n- mph / km/h toggle (great for import cars and international travel)\n- Speed statistics (max speed, average speed, and total distance — auto-calculated)\n- Data export (export your ride history as CSV)\n- 7-day free trial (try all premium features for free)\n\n◆ All Features\n- Real-time speed display (mph / km/h switchable)\n- Large, easy-to-read digital display\n- 3 font styles (System, Digital Modern, Digital Classic)\n- Location history recording with map view\n- Speed statistics (max, average, distance)\n- Data export (CSV format)\n- Color-coded pins based on speed (green: slow, yellow: medium, orange: fast, red: very fast)\n- Background recording support\n\n◆ Highlights\n- Simple and intuitive interface\n- Dark mode optimized black background design\n- Stores up to 1000 location records\n- View your route on Apple Maps\n\n◆ Premium Plan — 7-Day Free Trial\n- Speed statistics reports (max speed, average speed & distance)\n- CSV data export\n- Ad-free experience\nCancel anytime. Try everything free for 7 days — no commitment required.\n\nWhether you're driving, cycling, or running, this speedometer app is your perfect companion for tracking your speed on the go.\n\nTerms of Use: https://speedmeter-f9de0.web.app/terms.html",
+      "locale": "en-US",
+      "keywords": "speedometer,GPS,mph,HUD,car,bike,cycling,drive,workout,velocity,odometer,running,tracker,kmh,speed",
+      "marketingUrl": "https://speedmeter-f9de0.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://speedmeter-f9de0.web.app/support.html",
+      "whatsNew": "Updated App Store listing information."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3d905069-184e-46ef-879b-715c719bce72/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3d905069-184e-46ef-879b-715c719bce72/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3d905069-184e-46ef-879b-715c719bce72/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3d905069-184e-46ef-879b-715c719bce72/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3d905069-184e-46ef-879b-715c719bce72/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3d905069-184e-46ef-879b-715c719bce72/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3d905069-184e-46ef-879b-715c719bce72/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3d905069-184e-46ef-879b-715c719bce72/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3d905069-184e-46ef-879b-715c719bce72"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "8e2104e4-d81a-47fc-848a-cd76f251f631",
+    "attributes": {
+      "description": "自転車・車・ランニングの速度をリアルタイム計測。\n大きなデジタル表示で走行中も一目でわかる、シンプルなGPSスピードメーターアプリです。\n最高速度・平均速度・走行距離を自動集計し、走行データをCSVでエクスポートできます。\n\n◆ v1.2.0 新機能\n- mph / km/h 切り替え対応（海外ドライブ・輸入車にも最適）\n- 速度統計（最高速度・平均速度・走行距離を自動集計）\n- データエクスポート（走行記録をCSVで書き出し・共有）\n- 7日間無料トライアル（プレミアム機能を無料でお試し）\n\n◆ 全機能\n- リアルタイム速度表示（km/h・mph 切り替え可能）\n- 大きくて見やすいデジタル表示\n- 3種類のフォントスタイル（システム、デジタルモダン、デジタルクラシック）\n- 走行履歴の記録と地図表示\n- 速度統計（最高速度・平均速度・走行距離）\n- データエクスポート（CSV形式）\n- 速度に応じた色分けピン表示（緑：低速、黄：中速、橙：やや高速、赤：高速）\n- バックグラウンドでの記録に対応\n\n◆ 特徴\n- シンプルで直感的なインターフェース\n- ダークモードに最適化された黒背景デザイン\n- 最大1000件の走行履歴を保存\n- Apple純正マップで走行ルートを確認\n\n◆ プレミアムプラン（7日間無料トライアル実施中）\n- 速度統計レポート（最高速度・平均速度・走行距離）\n- 走行データのCSVエクスポート\n- 広告非表示\n解約はいつでも可能。まず7日間、完全無料でお試しください。\n\nドライブのお供に、サイクリングの記録に、ランニングのペース確認に。あらゆる移動シーンで活躍するスピードメーターアプリをぜひお試しください。\n\n利用規約: https://speedmeter-f9de0.web.app/terms.html",
+      "locale": "ja",
+      "keywords": "スピードメーター,速度計,GPS,mph,km/h,ドライブ,サイクリング,走行記録,バイク,自転車,トレーニング,ジョギング,計測,ツーリング,車,速度,ロードバイク,マラソン,ウォーキング,現在地",
+      "marketingUrl": null,
+      "promotionalText": null,
+      "supportUrl": "https://speedmeter-f9de0.web.app/support.html",
+      "whatsNew": "App Storeの掲載情報を更新しました。"
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8e2104e4-d81a-47fc-848a-cd76f251f631/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8e2104e4-d81a-47fc-848a-cd76f251f631/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8e2104e4-d81a-47fc-848a-cd76f251f631/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8e2104e4-d81a-47fc-848a-cd76f251f631/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8e2104e4-d81a-47fc-848a-cd76f251f631/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8e2104e4-d81a-47fc-848a-cd76f251f631/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8e2104e4-d81a-47fc-848a-cd76f251f631/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8e2104e4-d81a-47fc-848a-cd76f251f631/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8e2104e4-d81a-47fc-848a-cd76f251f631"
+    }
+  }
+]

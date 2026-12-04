@@ -1,0 +1,32 @@
+[
+  {
+    "type": "appInfoLocalizations",
+    "id": "f77b987a-04ba-4dd0-a596-479e631b7e83",
+    "attributes": {
+      "locale": "en-US",
+      "name": "Speedmeter - GPS Speedometer",
+      "subtitle": "Real-Time Speed & Trip Tracker",
+      "privacyPolicyUrl": "https://speedmeter-f9de0.web.app/privacy.html",
+      "privacyChoicesUrl": null,
+      "privacyPolicyText": null
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appInfoLocalizations/f77b987a-04ba-4dd0-a596-479e631b7e83"
+    }
+  },
+  {
+    "type": "appInfoLocalizations",
+    "id": "85fbbad7-7fa1-407c-916d-e0212c5695ad",
+    "attributes": {
+      "locale": "ja",
+      "name": "Speedmeter - GPS速度計・スピードメーター",
+      "subtitle": "自転車・車の速度計測と走行記録",
+      "privacyPolicyUrl": "https://speedmeter-f9de0.web.app/privacy.html",
+      "privacyChoicesUrl": null,
+      "privacyPolicyText": null
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appInfoLocalizations/85fbbad7-7fa1-407c-916d-e0212c5695ad"
+    }
+  }
+]

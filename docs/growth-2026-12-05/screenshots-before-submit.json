@@ -1,0 +1,606 @@
+{
+  "c36b58cd-baed-4f3c-99bd-ba750962eadd": {
+    "ja": {
+      "sets": [
+        {
+          "id": "623d1d26-cb98-483b-9d22-734ac04bf092",
+          "attributes": {
+            "screenshotDisplayType": "APP_IPAD_PRO_129"
+          },
+          "screenshots": [
+            {
+              "type": "appScreenshots",
+              "id": "26c5278a-e68c-46ad-901c-cf418a0cf00e"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "43888937-894c-4b06-b5fd-26adb39b4566"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "b23c413a-f948-4dd4-a697-7c90a210506e"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "1e6f09c9-5acb-4b96-8a02-e1052770441f"
+            }
+          ]
+        },
+        {
+          "id": "d28ff101-3b09-4363-a824-3398b1654ad5",
+          "attributes": {
+            "screenshotDisplayType": "APP_IPAD_PRO_3GEN_129"
+          },
+          "screenshots": [
+            {
+              "type": "appScreenshots",
+              "id": "192d6339-b99c-4073-808a-fa6384002589"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "e784fb16-4b54-4e1e-975d-9e290a90484c"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "34f4c636-c821-4cef-af05-accadd14bf7c"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "04b5f7e2-325d-4846-a6cd-7ffa671ca375"
+            }
+          ]
+        },
+        {
+          "id": "20b9b77b-facb-4906-983d-c9b5c776534c",
+          "attributes": {
+            "screenshotDisplayType": "APP_IPHONE_67"
+          },
+          "screenshots": [
+            {
+              "type": "appScreenshots",
+              "id": "f3a8f029-2ee9-4aed-9096-1c3e72f903ce"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "1b77695d-4f66-4bdf-a34c-71d22ed7626a"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "5fe30eb6-df1a-45c5-85e4-5b7addb9b620"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "54dfbb93-08fe-4005-a977-46cede1c38c5"
+            }
+          ]
+        }
+      ],
+      "screenshots": [
+        {
+          "id": "26c5278a-e68c-46ad-901c-cf418a0cf00e",
+          "fileName": "APP_IPAD_PRO_129-01.png",
+          "fileSize": 2112742,
+          "sourceFileChecksum": "f4eb70173f3ff63d9fd3d1b4c80f2fea"
+        },
+        {
+          "id": "43888937-894c-4b06-b5fd-26adb39b4566",
+          "fileName": "APP_IPAD_PRO_3GEN_129-02.png",
+          "fileSize": 2096095,
+          "sourceFileChecksum": "ee470980c8501583e8c30b185688c6e6"
+        },
+        {
+          "id": "b23c413a-f948-4dd4-a697-7c90a210506e",
+          "fileName": "APP_IPAD_PRO_3GEN_129-03.png",
+          "fileSize": 5787465,
+          "sourceFileChecksum": "dbbfe97370835ed0cc34ce4ed638ad51"
+        },
+        {
+          "id": "1e6f09c9-5acb-4b96-8a02-e1052770441f",
+          "fileName": "APP_IPAD_PRO_3GEN_129-04.png",
+          "fileSize": 2119291,
+          "sourceFileChecksum": "6f21dea63a8f4c5728db31b807912baf"
+        },
+        {
+          "id": "192d6339-b99c-4073-808a-fa6384002589",
+          "fileName": "APP_IPAD_PRO_129-01.png",
+          "fileSize": 2112742,
+          "sourceFileChecksum": "f4eb70173f3ff63d9fd3d1b4c80f2fea"
+        },
+        {
+          "id": "e784fb16-4b54-4e1e-975d-9e290a90484c",
+          "fileName": "APP_IPAD_PRO_3GEN_129-02.png",
+          "fileSize": 2096095,
+          "sourceFileChecksum": "ee470980c8501583e8c30b185688c6e6"
+        },
+        {
+          "id": "34f4c636-c821-4cef-af05-accadd14bf7c",
+          "fileName": "APP_IPAD_PRO_3GEN_129-03.png",
+          "fileSize": 5787465,
+          "sourceFileChecksum": "dbbfe97370835ed0cc34ce4ed638ad51"
+        },
+        {
+          "id": "04b5f7e2-325d-4846-a6cd-7ffa671ca375",
+          "fileName": "APP_IPAD_PRO_3GEN_129-04.png",
+          "fileSize": 2119291,
+          "sourceFileChecksum": "6f21dea63a8f4c5728db31b807912baf"
+        },
+        {
+          "id": "f3a8f029-2ee9-4aed-9096-1c3e72f903ce",
+          "fileName": "APP_IPHONE_67-01.png",
+          "fileSize": 1348977,
+          "sourceFileChecksum": "9e6276c8dae1d3d96c3991759d3eacb0"
+        },
+        {
+          "id": "1b77695d-4f66-4bdf-a34c-71d22ed7626a",
+          "fileName": "APP_IPHONE_67-02.png",
+          "fileSize": 1319035,
+          "sourceFileChecksum": "d717e33f76aa2be45007f0f3aa548434"
+        },
+        {
+          "id": "5fe30eb6-df1a-45c5-85e4-5b7addb9b620",
+          "fileName": "APP_IPHONE_67-03.png",
+          "fileSize": 3814497,
+          "sourceFileChecksum": "8f2a468ce74f7599dcd0ef55e0659fea"
+        },
+        {
+          "id": "54dfbb93-08fe-4005-a977-46cede1c38c5",
+          "fileName": "APP_IPHONE_67-04.png",
+          "fileSize": 1359134,
+          "sourceFileChecksum": "1de831d543a441d9e7a68d2a58663abd"
+        }
+      ]
+    },
+    "en-US": {
+      "sets": [
+        {
+          "id": "a635d16f-ebbd-4a75-898a-4ee3ddf7501a",
+          "attributes": {
+            "screenshotDisplayType": "APP_IPHONE_67"
+          },
+          "screenshots": [
+            {
+              "type": "appScreenshots",
+              "id": "83f25aea-0feb-4bdf-9648-096b14f91a28"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "a1ed4281-aef0-4039-96cf-a699e672ce4a"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "148781fe-f742-43e3-b9d0-e17a6c870ed2"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "16df5209-1fa7-4356-b06f-e97d02d2f173"
+            }
+          ]
+        },
+        {
+          "id": "60678457-0c81-4fd3-a2d2-6ab24868c437",
+          "attributes": {
+            "screenshotDisplayType": "APP_IPAD_PRO_3GEN_129"
+          },
+          "screenshots": [
+            {
+              "type": "appScreenshots",
+              "id": "1efeadbe-bdc0-417a-a927-2fc355602b54"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "90124bfa-8c58-42fc-8012-646468f3c0c7"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "3f3ed152-a6a4-4e87-921a-b9fb3a9291de"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "3d6f5851-af2f-4450-9ce6-e29989df80b9"
+            }
+          ]
+        },
+        {
+          "id": "86c490c0-bba6-4142-9319-51bb63a9951d",
+          "attributes": {
+            "screenshotDisplayType": "APP_IPAD_PRO_129"
+          },
+          "screenshots": [
+            {
+              "type": "appScreenshots",
+              "id": "bcd6c059-35c8-48ec-8b74-2f25df54fb9c"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "606f7d05-aa7e-4a71-9535-46b963ad8abb"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "12288e39-c4dd-4d28-9f0d-0765b6c6d3d2"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "b02fd949-c186-49e2-ba23-d638330b1f9f"
+            }
+          ]
+        }
+      ],
+      "screenshots": [
+        {
+          "id": "83f25aea-0feb-4bdf-9648-096b14f91a28",
+          "fileName": "APP_IPHONE_67-01.png",
+          "fileSize": 1335631,
+          "sourceFileChecksum": "d995124b37433fd4372f10f43ff0b2c5"
+        },
+        {
+          "id": "a1ed4281-aef0-4039-96cf-a699e672ce4a",
+          "fileName": "APP_IPHONE_67-02.png",
+          "fileSize": 1308383,
+          "sourceFileChecksum": "a19a3d909627473fbde87061b9744d69"
+        },
+        {
+          "id": "148781fe-f742-43e3-b9d0-e17a6c870ed2",
+          "fileName": "APP_IPHONE_67-03.png",
+          "fileSize": 3617267,
+          "sourceFileChecksum": "37d5e58394a7f887ca2856649e75f69d"
+        },
+        {
+          "id": "16df5209-1fa7-4356-b06f-e97d02d2f173",
+          "fileName": "APP_IPHONE_67-04.png",
+          "fileSize": 1346274,
+          "sourceFileChecksum": "bcc4b4cd9e50446aef525083e34e302f"
+        },
+        {
+          "id": "1efeadbe-bdc0-417a-a927-2fc355602b54",
+          "fileName": "APP_IPAD_PRO_3GEN_129-01.png",
+          "fileSize": 2098846,
+          "sourceFileChecksum": "de58b1a2ecdf6ff11207ebc59a9b3f0f"
+        },
+        {
+          "id": "90124bfa-8c58-42fc-8012-646468f3c0c7",
+          "fileName": "APP_IPAD_PRO_129-02.png",
+          "fileSize": 2084400,
+          "sourceFileChecksum": "797bed2fd876cb3019545c69bb13203d"
+        },
+        {
+          "id": "3f3ed152-a6a4-4e87-921a-b9fb3a9291de",
+          "fileName": "APP_IPAD_PRO_129-03.png",
+          "fileSize": 2151317,
+          "sourceFileChecksum": "f331a1c4dfb2353fe656f7e0c81fdabf"
+        },
+        {
+          "id": "3d6f5851-af2f-4450-9ce6-e29989df80b9",
+          "fileName": "APP_IPAD_PRO_129-04.png",
+          "fileSize": 2104301,
+          "sourceFileChecksum": "a885238d38045886c08b0ba6504f64cd"
+        },
+        {
+          "id": "bcd6c059-35c8-48ec-8b74-2f25df54fb9c",
+          "fileName": "APP_IPAD_PRO_3GEN_129-01.png",
+          "fileSize": 2098846,
+          "sourceFileChecksum": "de58b1a2ecdf6ff11207ebc59a9b3f0f"
+        },
+        {
+          "id": "606f7d05-aa7e-4a71-9535-46b963ad8abb",
+          "fileName": "APP_IPAD_PRO_129-02.png",
+          "fileSize": 2084400,
+          "sourceFileChecksum": "797bed2fd876cb3019545c69bb13203d"
+        },
+        {
+          "id": "12288e39-c4dd-4d28-9f0d-0765b6c6d3d2",
+          "fileName": "APP_IPAD_PRO_129-03.png",
+          "fileSize": 2151317,
+          "sourceFileChecksum": "f331a1c4dfb2353fe656f7e0c81fdabf"
+        },
+        {
+          "id": "b02fd949-c186-49e2-ba23-d638330b1f9f",
+          "fileName": "APP_IPAD_PRO_129-04.png",
+          "fileSize": 2104301,
+          "sourceFileChecksum": "a885238d38045886c08b0ba6504f64cd"
+        }
+      ]
+    }
+  },
+  "ab33fbad-7278-4b7d-bd50-5ff97144365e": {
+    "en-US": {
+      "sets": [
+        {
+          "id": "7443abe2-a0f2-4653-adc6-923b0fb90861",
+          "attributes": {
+            "screenshotDisplayType": "APP_IPHONE_67"
+          },
+          "screenshots": [
+            {
+              "type": "appScreenshots",
+              "id": "f265805c-b3d5-4ea1-9ab1-5d2d64a91170"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "5f166520-1f5b-4ea8-a128-da4fafbbd3bd"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "c5f98335-b2fc-476d-8e86-ee8ff8dbdeb3"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "da3b5781-b145-4e8e-a360-2c527cb97da4"
+            }
+          ]
+        },
+        {
+          "id": "90bb1211-e24a-4124-b87b-f7b36add2058",
+          "attributes": {
+            "screenshotDisplayType": "APP_IPAD_PRO_3GEN_129"
+          },
+          "screenshots": [
+            {
+              "type": "appScreenshots",
+              "id": "ad3bde57-421b-430c-8311-b9ca52a39dbc"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "a10fae67-2c2b-4e13-bc85-510a5b84a803"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "403541dc-d93c-4a71-a72d-19c02561c203"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "5a77a95e-4a57-4cd1-b30c-0a33e4ae9746"
+            }
+          ]
+        },
+        {
+          "id": "8921a2da-356d-4ae3-9704-c0c5c4660652",
+          "attributes": {
+            "screenshotDisplayType": "APP_IPAD_PRO_129"
+          },
+          "screenshots": [
+            {
+              "type": "appScreenshots",
+              "id": "083f4524-d849-4c14-9137-98d2aac7fa42"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "52dc5d7c-eb59-4b0d-9cce-eb2d67689b84"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "08e51c2b-cbdb-43f4-aef9-d9cefd429f56"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "dce70357-f858-421c-a83a-dcdabd3db127"
+            }
+          ]
+        }
+      ],
+      "screenshots": [
+        {
+          "id": "f265805c-b3d5-4ea1-9ab1-5d2d64a91170",
+          "fileName": "APP_IPHONE_67-01.png",
+          "fileSize": 1335631,
+          "sourceFileChecksum": "d995124b37433fd4372f10f43ff0b2c5"
+        },
+        {
+          "id": "5f166520-1f5b-4ea8-a128-da4fafbbd3bd",
+          "fileName": "APP_IPHONE_67-02.png",
+          "fileSize": 1308383,
+          "sourceFileChecksum": "a19a3d909627473fbde87061b9744d69"
+        },
+        {
+          "id": "c5f98335-b2fc-476d-8e86-ee8ff8dbdeb3",
+          "fileName": "APP_IPHONE_67-03.png",
+          "fileSize": 3617267,
+          "sourceFileChecksum": "37d5e58394a7f887ca2856649e75f69d"
+        },
+        {
+          "id": "da3b5781-b145-4e8e-a360-2c527cb97da4",
+          "fileName": "APP_IPHONE_67-04.png",
+          "fileSize": 1346274,
+          "sourceFileChecksum": "bcc4b4cd9e50446aef525083e34e302f"
+        },
+        {
+          "id": "ad3bde57-421b-430c-8311-b9ca52a39dbc",
+          "fileName": "APP_IPAD_PRO_3GEN_129-01.png",
+          "fileSize": 2098846,
+          "sourceFileChecksum": "de58b1a2ecdf6ff11207ebc59a9b3f0f"
+        },
+        {
+          "id": "a10fae67-2c2b-4e13-bc85-510a5b84a803",
+          "fileName": "APP_IPAD_PRO_129-02.png",
+          "fileSize": 2084400,
+          "sourceFileChecksum": "797bed2fd876cb3019545c69bb13203d"
+        },
+        {
+          "id": "403541dc-d93c-4a71-a72d-19c02561c203",
+          "fileName": "APP_IPAD_PRO_129-03.png",
+          "fileSize": 2151317,
+          "sourceFileChecksum": "f331a1c4dfb2353fe656f7e0c81fdabf"
+        },
+        {
+          "id": "5a77a95e-4a57-4cd1-b30c-0a33e4ae9746",
+          "fileName": "APP_IPAD_PRO_129-04.png",
+          "fileSize": 2104301,
+          "sourceFileChecksum": "a885238d38045886c08b0ba6504f64cd"
+        },
+        {
+          "id": "083f4524-d849-4c14-9137-98d2aac7fa42",
+          "fileName": "APP_IPAD_PRO_3GEN_129-01.png",
+          "fileSize": 2098846,
+          "sourceFileChecksum": "de58b1a2ecdf6ff11207ebc59a9b3f0f"
+        },
+        {
+          "id": "52dc5d7c-eb59-4b0d-9cce-eb2d67689b84",
+          "fileName": "APP_IPAD_PRO_129-02.png",
+          "fileSize": 2084400,
+          "sourceFileChecksum": "797bed2fd876cb3019545c69bb13203d"
+        },
+        {
+          "id": "08e51c2b-cbdb-43f4-aef9-d9cefd429f56",
+          "fileName": "APP_IPAD_PRO_129-03.png",
+          "fileSize": 2151317,
+          "sourceFileChecksum": "f331a1c4dfb2353fe656f7e0c81fdabf"
+        },
+        {
+          "id": "dce70357-f858-421c-a83a-dcdabd3db127",
+          "fileName": "APP_IPAD_PRO_129-04.png",
+          "fileSize": 2104301,
+          "sourceFileChecksum": "a885238d38045886c08b0ba6504f64cd"
+        }
+      ]
+    },
+    "ja": {
+      "sets": [
+        {
+          "id": "ec742313-b650-4d82-97fe-8b2a105c4c2c",
+          "attributes": {
+            "screenshotDisplayType": "APP_IPHONE_67"
+          },
+          "screenshots": [
+            {
+              "type": "appScreenshots",
+              "id": "f082d3c9-185e-4506-960b-4b2f0494f671"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "e842bdef-a605-4157-a469-431f929d0403"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "9445ccab-96a9-47cc-b7c6-852d11041b92"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "7e1ff862-3b6b-4f08-bfb0-cf85dfa9835b"
+            }
+          ]
+        },
+        {
+          "id": "030fc629-fb88-45ea-910e-368dfb6811e5",
+          "attributes": {
+            "screenshotDisplayType": "APP_IPAD_PRO_3GEN_129"
+          },
+          "screenshots": [
+            {
+              "type": "appScreenshots",
+              "id": "31449a5e-00f7-47c5-8952-b90ece773a4f"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "6d15c9df-1148-436c-90ff-d64b7c9d617d"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "9ed67171-c37d-472b-a0c8-7e7e1738fac7"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "e01b0d8a-5e71-461c-b909-09bdb47029ba"
+            }
+          ]
+        },
+        {
+          "id": "691cc521-3e3b-4192-bbb0-a0c951b14554",
+          "attributes": {
+            "screenshotDisplayType": "APP_IPAD_PRO_129"
+          },
+          "screenshots": [
+            {
+              "type": "appScreenshots",
+              "id": "3ebd242c-65d7-4be0-b75c-6f794610d28d"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "48aed93c-5b7f-4a56-870a-3d4c2c0190d7"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "7be00c1c-1ee0-45d7-ba30-a1b2f29dfbe5"
+            },
+            {
+              "type": "appScreenshots",
+              "id": "02521023-58de-4336-9c91-0cd017563831"
+            }
+          ]
+        }
+      ],
+      "screenshots": [
+        {
+          "id": "f082d3c9-185e-4506-960b-4b2f0494f671",
+          "fileName": "APP_IPHONE_67-01.png",
+          "fileSize": 1348977,
+          "sourceFileChecksum": "9e6276c8dae1d3d96c3991759d3eacb0"
+        },
+        {
+          "id": "e842bdef-a605-4157-a469-431f929d0403",
+          "fileName": "APP_IPHONE_67-02.png",
+          "fileSize": 1319035,
+          "sourceFileChecksum": "d717e33f76aa2be45007f0f3aa548434"
+        },
+        {
+          "id": "9445ccab-96a9-47cc-b7c6-852d11041b92",
+          "fileName": "APP_IPHONE_67-03.png",
+          "fileSize": 3814497,
+          "sourceFileChecksum": "8f2a468ce74f7599dcd0ef55e0659fea"
+        },
+        {
+          "id": "7e1ff862-3b6b-4f08-bfb0-cf85dfa9835b",
+          "fileName": "APP_IPHONE_67-04.png",
+          "fileSize": 1359134,
+          "sourceFileChecksum": "1de831d543a441d9e7a68d2a58663abd"
+        },
+        {
+          "id": "31449a5e-00f7-47c5-8952-b90ece773a4f",
+          "fileName": "APP_IPAD_PRO_129-01.png",
+          "fileSize": 2112742,
+          "sourceFileChecksum": "f4eb70173f3ff63d9fd3d1b4c80f2fea"
+        },
+        {
+          "id": "6d15c9df-1148-436c-90ff-d64b7c9d617d",
+          "fileName": "APP_IPAD_PRO_3GEN_129-02.png",
+          "fileSize": 2096095,
+          "sourceFileChecksum": "ee470980c8501583e8c30b185688c6e6"
+        },
+        {
+          "id": "9ed67171-c37d-472b-a0c8-7e7e1738fac7",
+          "fileName": "APP_IPAD_PRO_3GEN_129-03.png",
+          "fileSize": 5787465,
+          "sourceFileChecksum": "dbbfe97370835ed0cc34ce4ed638ad51"
+        },
+        {
+          "id": "e01b0d8a-5e71-461c-b909-09bdb47029ba",
+          "fileName": "APP_IPAD_PRO_3GEN_129-04.png",
+          "fileSize": 2119291,
+          "sourceFileChecksum": "6f21dea63a8f4c5728db31b807912baf"
+        },
+        {
+          "id": "3ebd242c-65d7-4be0-b75c-6f794610d28d",
+          "fileName": "APP_IPAD_PRO_129-01.png",
+          "fileSize": 2112742,
+          "sourceFileChecksum": "f4eb70173f3ff63d9fd3d1b4c80f2fea"
+        },
+        {
+          "id": "48aed93c-5b7f-4a56-870a-3d4c2c0190d7",
+          "fileName": "APP_IPAD_PRO_3GEN_129-02.png",
+          "fileSize": 2096095,
+          "sourceFileChecksum": "ee470980c8501583e8c30b185688c6e6"
+        },
+        {
+          "id": "7be00c1c-1ee0-45d7-ba30-a1b2f29dfbe5",
+          "fileName": "APP_IPAD_PRO_3GEN_129-03.png",
+          "fileSize": 5787465,
+          "sourceFileChecksum": "dbbfe97370835ed0cc34ce4ed638ad51"
+        },
+        {
+          "id": "02521023-58de-4336-9c91-0cd017563831",
+          "fileName": "APP_IPAD_PRO_3GEN_129-04.png",
+          "fileSize": 2119291,
+          "sourceFileChecksum": "6f21dea63a8f4c5728db31b807912baf"
+        }
+      ]
+    }
+  }
+}

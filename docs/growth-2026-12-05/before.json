@@ -1,0 +1,358 @@
+{
+  "checked_at": "2026-12-04T16:22:24.375743+00:00",
+  "versions": [
+    {
+      "id": "c36b58cd-baed-4f3c-99bd-ba750962eadd",
+      "attributes": {
+        "platform": "IOS",
+        "versionString": "1.4.1",
+        "appStoreState": "READY_FOR_SALE",
+        "appVersionState": "READY_FOR_DISTRIBUTION",
+        "copyright": "2025 entaku",
+        "reviewType": "APP_STORE",
+        "releaseType": "AFTER_APPROVAL",
+        "earliestReleaseDate": null,
+        "usesIdfa": null,
+        "downloadable": true,
+        "createdDate": "2026-10-23T16:44:29-07:00"
+      }
+    },
+    {
+      "id": "9567667c-376e-4ced-96f4-c7199c528b4a",
+      "attributes": {
+        "platform": "IOS",
+        "versionString": "1.4.0",
+        "appStoreState": "READY_FOR_SALE",
+        "appVersionState": "READY_FOR_DISTRIBUTION",
+        "copyright": "2025 entaku",
+        "reviewType": "APP_STORE",
+        "releaseType": "MANUAL",
+        "earliestReleaseDate": null,
+        "usesIdfa": null,
+        "downloadable": true,
+        "createdDate": "2026-09-15T04:47:35-07:00"
+      }
+    },
+    {
+      "id": "c3f6177f-b922-496a-b335-21f879b3e289",
+      "attributes": {
+        "platform": "IOS",
+        "versionString": "1.3.1",
+        "appStoreState": "READY_FOR_SALE",
+        "appVersionState": "READY_FOR_DISTRIBUTION",
+        "copyright": "2025 entaku",
+        "reviewType": "APP_STORE",
+        "releaseType": "MANUAL",
+        "earliestReleaseDate": null,
+        "usesIdfa": null,
+        "downloadable": true,
+        "createdDate": "2026-07-29T09:52:48-07:00"
+      }
+    },
+    {
+      "id": "74aef449-79b8-4936-a2e8-4caa3eed5c4e",
+      "attributes": {
+        "platform": "IOS",
+        "versionString": "1.3.0",
+        "appStoreState": "READY_FOR_SALE",
+        "appVersionState": "READY_FOR_DISTRIBUTION",
+        "copyright": "2025 entaku",
+        "reviewType": "APP_STORE",
+        "releaseType": "MANUAL",
+        "earliestReleaseDate": null,
+        "usesIdfa": null,
+        "downloadable": true,
+        "createdDate": "2026-05-07T18:56:23-07:00"
+      }
+    },
+    {
+      "id": "50ab25f7-17ca-4016-a321-256658e738cd",
+      "attributes": {
+        "platform": "IOS",
+        "versionString": "1.2.1",
+        "appStoreState": "READY_FOR_SALE",
+        "appVersionState": "READY_FOR_DISTRIBUTION",
+        "copyright": "2025 entaku",
+        "reviewType": "APP_STORE",
+        "releaseType": "MANUAL",
+        "earliestReleaseDate": null,
+        "usesIdfa": null,
+        "downloadable": true,
+        "createdDate": "2026-04-27T17:14:31-07:00"
+      }
+    },
+    {
+      "id": "3494887e-ebb7-4620-8c8f-3df8ece9b89c",
+      "attributes": {
+        "platform": "IOS",
+        "versionString": "1.2.0",
+        "appStoreState": "READY_FOR_SALE",
+        "appVersionState": "READY_FOR_DISTRIBUTION",
+        "copyright": "2025 entaku",
+        "reviewType": "APP_STORE",
+        "releaseType": "MANUAL",
+        "earliestReleaseDate": null,
+        "usesIdfa": null,
+        "downloadable": true,
+        "createdDate": "2026-03-24T08:54:23-07:00"
+      }
+    },
+    {
+      "id": "0fc1ae3a-a029-495b-a849-06b51a75a25c",
+      "attributes": {
+        "platform": "IOS",
+        "versionString": "1.1.2",
+        "appStoreState": "READY_FOR_SALE",
+        "appVersionState": "READY_FOR_DISTRIBUTION",
+        "copyright": "2025 entaku",
+        "reviewType": "APP_STORE",
+        "releaseType": "MANUAL",
+        "earliestReleaseDate": null,
+        "usesIdfa": null,
+        "downloadable": true,
+        "createdDate": "2026-02-16T15:40:12-08:00"
+      }
+    },
+    {
+      "id": "b113409c-1d7a-4f60-8fc9-115e01c913a0",
+      "attributes": {
+        "platform": "IOS",
+        "versionString": "1.1.1",
+        "appStoreState": "READY_FOR_SALE",
+        "appVersionState": "READY_FOR_DISTRIBUTION",
+        "copyright": "2025 entaku",
+        "reviewType": "APP_STORE",
+        "releaseType": "MANUAL",
+        "earliestReleaseDate": null,
+        "usesIdfa": null,
+        "downloadable": true,
+        "createdDate": "2026-02-08T16:22:12-08:00"
+      }
+    },
+    {
+      "id": "e126e3b8-e1e4-485b-b51d-059cd8574a93",
+      "attributes": {
+        "platform": "IOS",
+        "versionString": "1.1.0",
+        "appStoreState": "READY_FOR_SALE",
+        "appVersionState": "READY_FOR_DISTRIBUTION",
+        "copyright": "2025 entaku",
+        "reviewType": "APP_STORE",
+        "releaseType": "MANUAL",
+        "earliestReleaseDate": null,
+        "usesIdfa": null,
+        "downloadable": true,
+        "createdDate": "2026-01-15T06:21:50-08:00"
+      }
+    },
+    {
+      "id": "58a69fda-bf8e-45ca-8cf2-67e8387396e4",
+      "attributes": {
+        "platform": "IOS",
+        "versionString": "1.0",
+        "appStoreState": "READY_FOR_SALE",
+        "appVersionState": "READY_FOR_DISTRIBUTION",
+        "copyright": "2025 entaku",
+        "reviewType": "APP_STORE",
+        "releaseType": "AFTER_APPROVAL",
+        "earliestReleaseDate": null,
+        "usesIdfa": null,
+        "downloadable": true,
+        "createdDate": "2025-12-13T19:27:27-08:00"
+      }
+    }
+  ],
+  "appInfos": [
+    {
+      "type": "appInfos",
+      "id": "65e5e28b-1b5b-482f-82ae-aed598606f38",
+      "attributes": {
+        "appStoreState": "READY_FOR_SALE",
+        "state": "READY_FOR_DISTRIBUTION",
+        "appStoreAgeRating": "FOUR_PLUS",
+        "australiaAgeRating": null,
+        "brazilAgeRating": "L",
+        "brazilAgeRatingV2": "SELF_RATED_L",
+        "franceAgeRating": null,
+        "koreaAgeRating": null
+      },
+      "relationships": {
+        "ageRatingDeclaration": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appInfos/65e5e28b-1b5b-482f-82ae-aed598606f38/relationships/ageRatingDeclaration",
+            "related": "https://api.appstoreconnect.apple.com/v1/appInfos/65e5e28b-1b5b-482f-82ae-aed598606f38/ageRatingDeclaration"
+          }
+        },
+        "appInfoLocalizations": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appInfos/65e5e28b-1b5b-482f-82ae-aed598606f38/relationships/appInfoLocalizations",
+            "related": "https://api.appstoreconnect.apple.com/v1/appInfos/65e5e28b-1b5b-482f-82ae-aed598606f38/appInfoLocalizations"
+          }
+        },
+        "primaryCategory": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appInfos/65e5e28b-1b5b-482f-82ae-aed598606f38/relationships/primaryCategory",
+            "related": "https://api.appstoreconnect.apple.com/v1/appInfos/65e5e28b-1b5b-482f-82ae-aed598606f38/primaryCategory"
+          }
+        },
+        "primarySubcategoryOne": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appInfos/65e5e28b-1b5b-482f-82ae-aed598606f38/relationships/primarySubcategoryOne",
+            "related": "https://api.appstoreconnect.apple.com/v1/appInfos/65e5e28b-1b5b-482f-82ae-aed598606f38/primarySubcategoryOne"
+          }
+        },
+        "primarySubcategoryTwo": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appInfos/65e5e28b-1b5b-482f-82ae-aed598606f38/relationships/primarySubcategoryTwo",
+            "related": "https://api.appstoreconnect.apple.com/v1/appInfos/65e5e28b-1b5b-482f-82ae-aed598606f38/primarySubcategoryTwo"
+          }
+        },
+        "secondaryCategory": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appInfos/65e5e28b-1b5b-482f-82ae-aed598606f38/relationships/secondaryCategory",
+            "related": "https://api.appstoreconnect.apple.com/v1/appInfos/65e5e28b-1b5b-482f-82ae-aed598606f38/secondaryCategory"
+          }
+        },
+        "secondarySubcategoryOne": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appInfos/65e5e28b-1b5b-482f-82ae-aed598606f38/relationships/secondarySubcategoryOne",
+            "related": "https://api.appstoreconnect.apple.com/v1/appInfos/65e5e28b-1b5b-482f-82ae-aed598606f38/secondarySubcategoryOne"
+          }
+        },
+        "secondarySubcategoryTwo": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appInfos/65e5e28b-1b5b-482f-82ae-aed598606f38/relationships/secondarySubcategoryTwo",
+            "related": "https://api.appstoreconnect.apple.com/v1/appInfos/65e5e28b-1b5b-482f-82ae-aed598606f38/secondarySubcategoryTwo"
+          }
+        },
+        "territoryAgeRatings": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appInfos/65e5e28b-1b5b-482f-82ae-aed598606f38/relationships/territoryAgeRatings",
+            "related": "https://api.appstoreconnect.apple.com/v1/appInfos/65e5e28b-1b5b-482f-82ae-aed598606f38/territoryAgeRatings"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/appInfos/65e5e28b-1b5b-482f-82ae-aed598606f38"
+      }
+    }
+  ],
+  "live_localizations": [
+    {
+      "type": "appStoreVersionLocalizations",
+      "id": "e99f58e1-6ed9-4a46-80fd-aef682e967af",
+      "attributes": {
+        "description": "自転車・車・ランニングの速度をリアルタイム計測。\n大きなデジタル表示で走行中も一目でわかる、シンプルなGPSスピードメーターアプリです。\n最高速度・平均速度・走行距離を自動集計し、走行データをCSVでエクスポートできます。\n\n◆ v1.2.0 新機能\n- mph / km/h 切り替え対応（海外ドライブ・輸入車にも最適）\n- 速度統計（最高速度・平均速度・走行距離を自動集計）\n- データエクスポート（走行記録をCSVで書き出し・共有）\n- 7日間無料トライアル（プレミアム機能を無料でお試し）\n\n◆ 全機能\n- リアルタイム速度表示（km/h・mph 切り替え可能）\n- 大きくて見やすいデジタル表示\n- 3種類のフォントスタイル（システム、デジタルモダン、デジタルクラシック）\n- 走行履歴の記録と地図表示\n- 速度統計（最高速度・平均速度・走行距離）\n- データエクスポート（CSV形式）\n- 速度に応じた色分けピン表示（緑：低速、黄：中速、橙：やや高速、赤：高速）\n- バックグラウンドでの記録に対応\n\n◆ 特徴\n- シンプルで直感的なインターフェース\n- ダークモードに最適化された黒背景デザイン\n- 最大1000件の走行履歴を保存\n- Apple純正マップで走行ルートを確認\n\n◆ プレミアムプラン（7日間無料トライアル実施中）\n- 速度統計レポート（最高速度・平均速度・走行距離）\n- 走行データのCSVエクスポート\n- 広告非表示\n解約はいつでも可能。まず7日間、完全無料でお試しください。\n\nドライブのお供に、サイクリングの記録に、ランニングのペース確認に。あらゆる移動シーンで活躍するスピードメーターアプリをぜひお試しください。\n\n利用規約: https://speedmeter-f9de0.web.app/terms.html",
+        "locale": "ja",
+        "keywords": "スピードメーター,速度計,GPS,mph,km/h,ドライブ,サイクリング,走行記録,バイク,自転車,トレーニング,ジョギング,計測,ツーリング,車,速度,ロードバイク,マラソン,ウォーキング,現在地",
+        "marketingUrl": null,
+        "promotionalText": null,
+        "supportUrl": "https://speedmeter-f9de0.web.app/support.html",
+        "whatsNew": "iOS 27.1向けにアプリを更新しました。"
+      },
+      "relationships": {
+        "appScreenshotSets": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e99f58e1-6ed9-4a46-80fd-aef682e967af/relationships/appScreenshotSets",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e99f58e1-6ed9-4a46-80fd-aef682e967af/appScreenshotSets"
+          }
+        },
+        "appPreviewSets": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e99f58e1-6ed9-4a46-80fd-aef682e967af/relationships/appPreviewSets",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e99f58e1-6ed9-4a46-80fd-aef682e967af/appPreviewSets"
+          }
+        },
+        "searchKeywords": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e99f58e1-6ed9-4a46-80fd-aef682e967af/relationships/searchKeywords",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e99f58e1-6ed9-4a46-80fd-aef682e967af/searchKeywords"
+          }
+        },
+        "placements": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e99f58e1-6ed9-4a46-80fd-aef682e967af/relationships/placements",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e99f58e1-6ed9-4a46-80fd-aef682e967af/placements"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e99f58e1-6ed9-4a46-80fd-aef682e967af"
+      }
+    },
+    {
+      "type": "appStoreVersionLocalizations",
+      "id": "baa4fc8b-f4ce-4377-bbbb-b9382b96eb7b",
+      "attributes": {
+        "description": "Track your speed in real-time — for driving, cycling, or running.\nLarge digital display you can read at a glance. Automatically records max speed, average speed, and total distance.\nExport your trip history as CSV and take full ownership of your data.\n\n◆ New in v1.2.0\n- mph / km/h toggle (great for import cars and international travel)\n- Speed statistics (max speed, average speed, and total distance — auto-calculated)\n- Data export (export your ride history as CSV)\n- 7-day free trial (try all premium features for free)\n\n◆ All Features\n- Real-time speed display (mph / km/h switchable)\n- Large, easy-to-read digital display\n- 3 font styles (System, Digital Modern, Digital Classic)\n- Location history recording with map view\n- Speed statistics (max, average, distance)\n- Data export (CSV format)\n- Color-coded pins based on speed (green: slow, yellow: medium, orange: fast, red: very fast)\n- Background recording support\n\n◆ Highlights\n- Simple and intuitive interface\n- Dark mode optimized black background design\n- Stores up to 1000 location records\n- View your route on Apple Maps\n\n◆ Premium Plan — 7-Day Free Trial\n- Speed statistics reports (max speed, average speed & distance)\n- CSV data export\n- Ad-free experience\nCancel anytime. Try everything free for 7 days — no commitment required.\n\nWhether you're driving, cycling, or running, this speedometer app is your perfect companion for tracking your speed on the go.\n\nTerms of Use: https://speedmeter-f9de0.web.app/terms.html",
+        "locale": "en-US",
+        "keywords": "speedometer,GPS,mph,HUD,car,bike,cycling,drive,workout,velocity,odometer,running,tracker,kmh,speed",
+        "marketingUrl": "https://speedmeter-f9de0.web.app",
+        "promotionalText": null,
+        "supportUrl": "https://speedmeter-f9de0.web.app/support.html",
+        "whatsNew": "Updated the app for iOS 27.1."
+      },
+      "relationships": {
+        "appScreenshotSets": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/baa4fc8b-f4ce-4377-bbbb-b9382b96eb7b/relationships/appScreenshotSets",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/baa4fc8b-f4ce-4377-bbbb-b9382b96eb7b/appScreenshotSets"
+          }
+        },
+        "appPreviewSets": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/baa4fc8b-f4ce-4377-bbbb-b9382b96eb7b/relationships/appPreviewSets",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/baa4fc8b-f4ce-4377-bbbb-b9382b96eb7b/appPreviewSets"
+          }
+        },
+        "searchKeywords": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/baa4fc8b-f4ce-4377-bbbb-b9382b96eb7b/relationships/searchKeywords",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/baa4fc8b-f4ce-4377-bbbb-b9382b96eb7b/searchKeywords"
+          }
+        },
+        "placements": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/baa4fc8b-f4ce-4377-bbbb-b9382b96eb7b/relationships/placements",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/baa4fc8b-f4ce-4377-bbbb-b9382b96eb7b/placements"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/baa4fc8b-f4ce-4377-bbbb-b9382b96eb7b"
+      }
+    }
+  ],
+  "info_localizations": [
+    {
+      "type": "appInfoLocalizations",
+      "id": "a0ad4c92-c01f-44ff-b7e5-ccf5c284886e",
+      "attributes": {
+        "locale": "en-US",
+        "name": "Speedmeter - GPS Speedometer",
+        "subtitle": "Real-Time Speed & Trip Tracker",
+        "privacyPolicyUrl": "https://speedmeter-f9de0.web.app/privacy.html",
+        "privacyChoicesUrl": null,
+        "privacyPolicyText": null
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/appInfoLocalizations/a0ad4c92-c01f-44ff-b7e5-ccf5c284886e"
+      }
+    },
+    {
+      "type": "appInfoLocalizations",
+      "id": "6d994b8b-bcea-41b3-8da2-3d00dda1e969",
+      "attributes": {
+        "locale": "ja",
+        "name": "Speedmeter - GPS速度計・スピードメーター",
+        "subtitle": "リアルタイム速度計測・走行記録",
+        "privacyPolicyUrl": "https://speedmeter-f9de0.web.app/privacy.html",
+        "privacyChoicesUrl": null,
+        "privacyPolicyText": null
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/appInfoLocalizations/6d994b8b-bcea-41b3-8da2-3d00dda1e969"
+      }
+    }
+  ]
+}

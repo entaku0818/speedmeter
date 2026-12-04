@@ -1,0 +1,32 @@
+{
+  "archive_succeeded": true,
+  "export_succeeded": true,
+  "tests_succeeded": true,
+  "tests": [
+    "Test case 'AppOpenAdGateTests/handlesInvalidCounters()' passed on 'Clone 1 of iPhone 18 Pro - speedmeter (46382)' (0.000 seconds)",
+    "Test case 'AppOpenAdGateTests/adUnitIDMatchesBuildConfiguration()' passed on 'Clone 1 of iPhone 18 Pro - speedmeter (46382)' (0.001 seconds)",
+    "Test case 'AppOpenAdGateTests/isConfiguredMatchesInfoPlist()' passed on 'Clone 1 of iPhone 18 Pro - speedmeter (46382)' (0.001 seconds)",
+    "Test case 'AppOpenAdGateTests/showsOnlyEveryNthLaunch()' passed on 'Clone 1 of iPhone 18 Pro - speedmeter (46382)' (0.001 seconds)",
+    "Test case 'MapFilteringTests/filterRecordsEmptyWhenOutsideRegion()' passed on 'Clone 1 of iPhone 18 Pro - speedmeter (46382)' (0.006 seconds)",
+    "Test case 'MapFilteringTests/filterRecordsInRegion()' passed on 'Clone 1 of iPhone 18 Pro - speedmeter (46382)' (0.006 seconds)",
+    "Test case 'AppOpenAdGateTests/doesNotShowOnFirstLaunch()' passed on 'Clone 1 of iPhone 18 Pro - speedmeter (46382)' (0.006 seconds)",
+    "Test case 'speedmeterTests/speedConversionMsToKmh()' passed on 'Clone 1 of iPhone 18 Pro - speedmeter (46382)' (0.006 seconds)",
+    "Test case 'speedmeterTests/speedConversionVariousValues()' passed on 'Clone 1 of iPhone 18 Pro - speedmeter (46382)' (0.001 seconds)",
+    "Test case 'speedmeterTests/trackingStateToggle()' passed on 'Clone 1 of iPhone 18 Pro - speedmeter (46382)' (0.007 seconds)",
+    "Test case 'MapFilteringTests/filterRecordsLimitsCount()' passed on 'Clone 1 of iPhone 18 Pro - speedmeter (46382)' (0.007 seconds)",
+    "Test case 'speedmeterTests/locationManagerInitialState()' passed on 'Clone 1 of iPhone 18 Pro - speedmeter (46382)' (0.008 seconds)",
+    "Test case 'MapFilteringTests/filterRecordsSamplingIsEvenlyDistributed()' passed on 'Clone 1 of iPhone 18 Pro - speedmeter (46382)' (0.001 seconds)"
+  ],
+  "ipa_sha256": "153711236d5ef5141af94b2880311326d1f0a853b7944f57a9a8a1f8acaabba3",
+  "archive": {
+    "ApplicationPath": "Applications/speedmeter.app",
+    "Architectures": [
+      "arm64"
+    ],
+    "CFBundleIdentifier": "com.entaku.speedmeter",
+    "CFBundleShortVersionString": "1.4.2",
+    "CFBundleVersion": "19",
+    "SigningIdentity": "Apple Development: Takuya Endo (8M7N78R8UW)",
+    "Team": "4YZQY4C47E"
+  }
+}
